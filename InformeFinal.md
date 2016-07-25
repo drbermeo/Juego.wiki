@@ -25,16 +25,13 @@ Para ganar el juego, debes reventar la burbuja blanca.
 
 **_Obstáculos del juego_**
 
-Hay tres obstáculos que debes evitar:
-* :large_blue_circle: Burbuja Azul :large_blue_circle:
+Hay un obstaculo que debes evitar:
 
-Si revienta la burbuja azul, pierde el juego.
 * :red_circle: Burbuja Roja :red_circle:
 
-Si revienta la burbuja roja, se duplica la burbuja azul.
+Si revienta la burbuja roja, pierde el juego.
 * :black_circle: Burbuja Negra :black_circle:
 
-Si revienta la burbuja negra, la burbuja blanca cambia de posición.
 
 **_¿Qué es Pilas Engine?_**
 
