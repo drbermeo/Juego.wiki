@@ -1,4 +1,4 @@
-# _"White Bubble :white_circle:"_
+# _":white_circle: White Bubble :white_circle:"_
 ## Introducción
 Nuestro proyecto para la materia de Fundamentos de Programación se basa en la creación de un mini juego en la plataforma de Pilas Engine, con el uso de código básico, fácil, sencillo de entender, el mismo que nos ayudará a obtener nuevos conocimientos que nos servirán a lo largo de nuestra carrera.
 ## Justificación
@@ -26,13 +26,13 @@ Para ganar el juego, debes reventar la burbuja blanca.
 **_Obstáculos del juego_**
 
 Hay tres obstáculos que debes evitar:
-* Burbuja Azul 
+* :large_blue_circle: Burbuja Azul :large_blue_circle:
 
 Si revienta la burbuja azul, pierde el juego.
-* Burbuja Roja
+* :red_circle: Burbuja Roja :red_circle:
 
 Si revienta la burbuja roja, se duplica la burbuja azul.
-* Burbuja Negra
+* :black_circle: Burbuja Negra :black_circle:
 
 Si revienta la burbuja negra, la burbuja blanca cambia de posición.
 
@@ -77,3 +77,5 @@ Este proyecto fue desarrollado satisfactoriamente, en el que de acuerdo a los ob
 Hicimos uso de la plataforma Pilas y fue fácil su utilización, ya que tiene un entorno básico para programar los juegos.
 
 ## Anexos
+**_Código Fuente_**
+![Foto1] (C:\Users\Usuario\Documents\UTPL_XIME\CUARTO CICLO\PROGRAMACION\JuegoPilas)
