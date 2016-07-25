@@ -1,4 +1,4 @@
-# _":white_circle: White Bubble :white_circle:"_
+# _:white_circle: White Bubble :white_circle:_
 ## Introducción
 Nuestro proyecto para la materia de Fundamentos de Programación se basa en la creación de un mini juego en la plataforma de Pilas Engine, con el uso de código básico, fácil, sencillo de entender, el mismo que nos ayudará a obtener nuevos conocimientos que nos servirán a lo largo de nuestra carrera.
 ## Justificación
